@@ -8,6 +8,8 @@ ClickCart is an independently reconstructed and enhanced version of a first-year
 
 The application demonstrates full-stack web development, responsive user interface design, relational database management and the implementation of core e-commerce functionalities using HTML, CSS, JavaScript, PHP and MySQL.
 
+![Homepage](screenshots/HomePage.png)
+
 ## Technologies Used
 
 - **HTML5** – Web page structure
@@ -62,7 +64,7 @@ The application demonstrates full-stack web development, responsive user interfa
 
 ### Homepage
 
-![Homepage](screenshots/Homepage.png)
+![Homepage](screenshots/HomePage.png)
 
 ### Product Catalogue
 
