@@ -1,0 +1,28 @@
+# Environment and private configuration
+.env
+.env.*
+!.env.example
+config/db.local.php
+
+# IDE settings
+.vscode/
+.idea/
+
+# Log files
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Project archives
+*.zip
+*.rar
+*.7z
