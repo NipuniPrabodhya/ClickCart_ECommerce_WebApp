@@ -58,32 +58,23 @@ The application demonstrates full-stack web development, responsive user interfa
 - Store inquiries in the MySQL database.
 - Display submission confirmation and error messages.
 
-## Individual Contributions
-
-The primary individual contributions to the original academic project focused on:
-
-- Shopping cart implementation and management.
-- Product quantity updates and price calculations.
-- Contact Us page development.
-- Customer inquiry form validation and database integration.
-
 ## Application Screenshots
 
 ### Homepage
 
-![Homepage](screenshots/homepage.png)
+![Homepage](screenshots/Homepage.png)
 
 ### Product Catalogue
 
-![Product Catalogue](screenshots/products.png)
+![Product Catalogue](screenshots/Products.png)
 
 ### Shopping Cart
 
-![Shopping Cart](screenshots/shoppingcart.png)
+![Shopping Cart](screenshots/ShoppingCart.png)
 
 ### Contact Us
 
-![Contact Us](screenshots/contactus.png)
+![Contact Us](screenshots/ContactUs.png)
 
 ## System Architecture
 
